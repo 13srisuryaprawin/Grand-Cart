@@ -1,0 +1,124 @@
+
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+    background: linear-gradient(135deg, #b9f4b4, #8edb98, #5ca76e);
+    background-attachment: fixed;
+    color: #1a1a1a;
+}
+
+
+.navbar {
+    background: linear-gradient(135deg, #2d5f38, #3f7847);
+    padding: 16px 25px;
+    color: #eaffea;
+    font-weight: 600;
+
+    border-bottom: 3px solid rgba(255,255,255,0.25);
+    box-shadow: 
+        0 6px 18px rgba(0,0,0,0.25),
+        0 0 25px rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(6px);
+    letter-spacing: 1px;
+}
+
+.card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.92) !important;
+    padding: 25px;
+    border-radius: 22px;
+
+
+    border: 6px solid transparent;
+    border-image: url("https://www.transparenttextures.com/patterns/green-dust-and-scratches.png") 20 round;
+
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.20),
+        inset 0 0 20px rgba(76, 175, 80, 0.12);
+
+    transition: all 0.45s ease;
+}
+
+
+.card::after {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    right: -8px;
+    bottom: -8px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, rgba(76,175,80,0.15), rgba(255,255,255,0));
+    z-index: -1;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.card:hover::after {
+    opacity: 1;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.07);
+
+    box-shadow:
+        0 14px 35px rgba(0,0,0,0.28),
+        0 0 35px rgba(76, 175, 80, 0.7),
+        0 0 60px rgba(56, 142, 60, 0.5),
+        inset 0 0 25px rgba(76, 175, 80, 0.20);
+
+    background: rgba(255, 255, 255, 0.97) !important;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 10px;
+    border-radius: 12px;
+    border: 2px solid #8fbc8f;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #3e8e41;
+    box-shadow: 0 0 10px rgba(76,175,80,0.4);
+}
+
+.card .btn {
+    background: linear-gradient(135deg, #3e8e41, #58b75c);
+    border: none;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: 0.35s ease;
+
+    box-shadow: 
+        0 6px 15px rgba(76, 175, 80, 0.3),
+        inset 0 0 10px rgba(255,255,255,0.3);
+}
+
+
+.card .btn:hover {
+    background: linear-gradient(135deg, #4caf50, #6cd96f);
+    transform: scale(1.1);
+
+    box-shadow:
+        0 10px 25px rgba(76,175,80,0.5),
+        0 0 20px rgba(76,175,80,0.6),
+        inset 0 0 15px rgba(255,255,255,0.4);
+}
+
+.card .btn:active {
+    transform: scale(0.97);
+}
